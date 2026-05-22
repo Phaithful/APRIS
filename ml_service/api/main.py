@@ -49,6 +49,8 @@ def load_models():
         import tensorflow as tf  # noqa: F401
         import keras
 
+import utils.transport
+import utils.session
         # Keras 3 removed `renorm` from BatchNormalization, but MobileNetV2
         # checkpoints still contain it in their config. Patch from_config so
         # those keys are silently stripped before the layer is constructed.
